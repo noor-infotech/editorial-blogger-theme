@@ -1,44 +1,47 @@
 # Free Blogspot Theme
 
-A clean, modern, warm-editorial **Blogger (Blogspot)** XML theme (`b:layoutsVersion='3'`) built for fast, distraction-free blogging with built-in dark mode, zero external JS framework bloat, and no forced Blogger attribution in the footer.
+![Free Blogspot Theme preview](preview.png)
+
+A clean, modern, warm-editorial **Blogger (Blogspot)** XML theme (`b:layoutsVersion='3'`) by [Noor Infotech & Software Solutions](https://noorinfotech.co.in) — built for fast, distraction-free blogging with built-in dark mode and no forced Blogger attribution in the footer.
+
+> The preview above is a design representation of the theme layout and colours.
 
 ## Features
 
-- **Modern Editorial Layout**:
-  - **2-Tier Masthead Header** with top brand strip, blog title & description, pill-shaped search bar, and full-width horizontal navigation bar (`PageList`).
-  - **Full-Width Dark Featured Story (`FeaturedPost`)** split hero card at the top of the homepage.
-  - **Left Sticky Sidebar + Right Horizontal Article Feed** on desktop, collapsing cleanly to a slide-out mobile drawer on tablets/phones.
-  - **Distraction-Free Single Post Reader** (`840px` centered reading column) with a live **Reading Progress Bar**, automatic **Reading Time Badge**, clean typography (`Bricolage Grotesque`, `Plus Jakarta Sans`, `Newsreader`, `JetBrains Mono`), styled blockquotes, tables, and code blocks.
-  - **3-Column "More Stories" Shelf** (`PopularPosts`) below articles.
-- **Built-in Light & Dark Mode**: Persists user preference in `localStorage` and respects `prefers-color-scheme`.
-- **Clean Footer**: Automatically uses your blog title and homepage URL (`data:blog.title` / `data:blog.homepageUrl`) with a smooth "Back to top" button and no `Powered by Blogger` branding.
-- **Blogger Theme Designer Ready**: Includes standard `<Variable>` groups so you can customize colors and widths from **Theme → Customize**.
+- **2-tier masthead** — brand strip, blog title and description, pill search bar, full-width navigation (`PageList`)
+- **Featured story hero** — full-width dark split card on the homepage (`FeaturedPost`)
+- **Sticky sidebar + article feed** on desktop; slide-out drawer on tablets and phones
+- **Distraction-free reader** — 840px centred column, reading progress bar, reading-time badge, styled blockquotes, tables and code
+- **Light & dark mode** — persists in `localStorage`, respects `prefers-color-scheme`
+- **Theme Designer ready** — colours and widths editable in **Theme → Customize**
+- **Clean footer** — uses your blog title and homepage URL automatically, with a back-to-top button
+
+Fonts load from Google Fonts (Bricolage Grotesque, Plus Jakarta Sans, Newsreader, JetBrains Mono).
 
 ## Installation
 
-1. Download [`free-blogspot-theme.xml`](./free-blogspot-theme.xml) from this repository.
-2. Open your **Blogger Dashboard** → **Theme**.
-3. *(Recommended)* Click the dropdown arrow next to **Customize** → **Backup** to save your current theme.
-4. Click **Customize** dropdown → **Restore** → **Upload** and select `free-blogspot-theme.xml` (or choose **Edit HTML**, replace everything with the contents of `free-blogspot-theme.xml`, and save).
+1. Download `free-blogspot-theme.xml` from the [latest release](https://github.com/noor-infotech/free-blogspot-theme/releases) (or from this repository).
+2. Open your **Blogger Dashboard → Theme**.
+3. Recommended: click the dropdown next to **Customize → Backup** to save your current theme.
+4. Click **Customize** dropdown → **Restore → Upload** and select `free-blogspot-theme.xml`.
+   (Or choose **Edit HTML**, replace everything with the file contents, and save.)
+5. Tip: try it on a backup/test blog first before applying it to your live blog.
 
 ## Customization
 
-- **Colors & Widths**: Go to **Theme → Customize** to adjust `Main Color` (`#d94e28`), background color, post border radius, and sidebar width.
-- **Top Navigation Menu**: Go to **Layout → Page List (Top)** to add pages or custom links.
-- **Featured Story**: Go to **Layout → Featured Post** to pick a specific post or automatically highlight your latest post.
-- **Sidebar Widgets**: Manage **About Editor**, **Explore Topics (Labels)**, and **Archive** directly in **Layout → Sidebar**.
+- **Colours & widths:** Theme → Customize (main colour `#d94e28`, background, radius, sidebar width)
+- **Top navigation:** Layout → Page List (Top)
+- **Featured story:** Layout → Featured Post
+- **Sidebar widgets:** Layout → Sidebar (About, Labels, Archive)
 
-## Repository Contents
+## Support
 
-```text
-free-blogspot-theme/
-├── free-blogspot-theme.xml   # Ready-to-upload Blogger XML theme
-├── README.md                 # Documentation & setup guide
-├── CHANGELOG.md              # Version history
-├── LICENSE                   # MIT License
-└── .gitignore
-```
+- Bugs and questions: open a GitHub issue in this repository
+- Website: https://noorinfotech.co.in
+- Email: info@noorinfotech.co.in
 
 ## License
 
-Released under the [MIT License](./LICENSE). Free for personal and commercial Blogspot blogs.
+MIT License — free for personal and commercial Blogspot blogs. See [LICENSE](LICENSE).
+
+Maintained by Noor Infotech & Software Solutions, Malegaon, Maharashtra, India.
