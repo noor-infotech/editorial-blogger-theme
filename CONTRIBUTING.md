@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in Free Blogspot Theme.
+Thanks for your interest in Editorial Blogger Theme.
 
 ## Reporting issues
 
