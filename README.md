@@ -20,10 +20,10 @@ Fonts load from Google Fonts (Bricolage Grotesque, Plus Jakarta Sans, Newsreader
 
 ## Installation
 
-1. Download `free-blogspot-theme.xml` from the [latest release](https://github.com/noor-infotech/editorial-blogger-theme/releases) (or from this repository).
+1. Download `editorial-blogger-theme.xml` from the [latest release](https://github.com/noor-infotech/editorial-blogger-theme/releases) (or from this repository).
 2. Open your **Blogger Dashboard → Theme**.
 3. Recommended: click the dropdown next to **Customize → Backup** to save your current theme.
-4. Click **Customize** dropdown → **Restore → Upload** and select `free-blogspot-theme.xml`.
+4. Click **Customize** dropdown → **Restore → Upload** and select `editorial-blogger-theme.xml`.
    (Or choose **Edit HTML**, replace everything with the file contents, and save.)
 5. Tip: try it on a backup/test blog first before applying it to your live blog.
 
