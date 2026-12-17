@@ -1,6 +1,6 @@
-# Free Blogspot Theme
+# Editorial Blogger Theme
 
-![Free Blogspot Theme preview](preview.png)
+![Editorial Blogger Theme preview](preview.png)
 
 A clean, modern, warm-editorial **Blogger (Blogspot)** XML theme (`b:layoutsVersion='3'`) by [Noor Infotech & Software Solutions](https://noorinfotech.co.in) — built for fast, distraction-free blogging with built-in dark mode and no forced Blogger attribution in the footer.
 
@@ -20,7 +20,7 @@ Fonts load from Google Fonts (Bricolage Grotesque, Plus Jakarta Sans, Newsreader
 
 ## Installation
 
-1. Download `free-blogspot-theme.xml` from the [latest release](https://github.com/noor-infotech/free-blogspot-theme/releases) (or from this repository).
+1. Download `free-blogspot-theme.xml` from the [latest release](https://github.com/noor-infotech/editorial-blogger-theme/releases) (or from this repository).
 2. Open your **Blogger Dashboard → Theme**.
 3. Recommended: click the dropdown next to **Customize → Backup** to save your current theme.
 4. Click **Customize** dropdown → **Restore → Upload** and select `free-blogspot-theme.xml`.
